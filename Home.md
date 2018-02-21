@@ -9,8 +9,8 @@ LagGoggles is a mod, that allows server admins aswell as players to detect lag s
 By default, players are allowed to start the profiler, and receive the result which is trimmed to their surroundings. In general, this means you can only see your own base, and not someone else's. The server has a config to adjust restrictions for non-operators.
 What you can do is check your own base for lag, and try and optimize your setup. You can also send bug reports to the mod author of a specific block, and have the author optimize their code. There's alot of blocks out there that aren't written as good as one may suspect!
 
-## I have it installed, now what?
-Start your game, load a world or join a server with LagGoggles installed and hit the `insert` key! If this doesn't work for you, Go into options, and change the keybind.
+## Which version to install?
+If you have [SpongeForge](https://github.com/SpongePowered/SpongeForge) installed, download the `SPONGEFORGE` version. If you don't have SpongeForge installed, simply use the `FORGE` version.
 
-## This wiki sucks
-Yes it does! Its a work in progress!
+## I have it installed, now what?
+Start your game, load a world or join a server with LagGoggles installed and hit the `insert` key! If this doesn't work for you, Go into your in-game options, and change the keybind.
