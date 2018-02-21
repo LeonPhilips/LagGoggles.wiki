@@ -5,4 +5,4 @@ Currently, 3 different gradients are supported:
 1. BLUE_TO_RED
 1. GREEN_TO_BLUE
 
-Based on my assumption that screens only emit RGB light, I made these modes. If I'm missing a mode, please [submit an issue](https://github.com/TerminatorNL/LagGoggles/issues) and I'll add it!
+Based on my assumption that screens only emit RGB light, I made these modes. If I'm missing a mode, please [submit an issue](https://github.com/TerminatorNL/LagGoggles/issues/new) and I'll add it!
