@@ -1,0 +1,3 @@
+The squares you see in the sky are designed for admins as a quick way to see where bases are located. You'll notice that most of those squares are [green](https://github.com/TerminatorNL/LagGoggles/wiki/Colors-and-colorblindness), and some start turning [red](https://github.com/TerminatorNL/LagGoggles/wiki/Colors-and-colorblindness).
+
+The colour is calculated by the contents of the chunk, and not the chunk itself. All contents in the chunk are summed up, and a gradient is created. To make this chunk turn completely [red](https://github.com/TerminatorNL/LagGoggles/wiki/Colors-and-colorblindness), the sum must be **10 times higher** than the `GRADIENT_MAXED_OUT_AT_MICROSECONDS` option in your client 
